@@ -22,7 +22,7 @@ Keep the passwords in a password manager rather than on a sticky note or in a sp
 
 Two-step sign-in (also called multifactor authentication, or MFA) means a stolen password alone is not enough to get in: the person signing in also needs a code or a prompt on a phone. CISA's [Turn On MFA](https://www.cisa.gov/secure-our-world/turn-mfa) page asks everyone to switch it on.
 
-If you only have time for a few accounts, start with the ones that unlock everything else:
+If you only have time for a few accounts, start with the ones that open the door to everything else:
 
 1. **E-mail.** Password resets for most other accounts arrive here.
 2. **Your domain registrar.** Whoever controls the domain controls your website and your e-mail address.
