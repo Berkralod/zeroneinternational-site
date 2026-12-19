@@ -60,7 +60,7 @@ jobs:
       - name: Browser tests must pass before publishing
         run: npx playwright test
         working-directory: tests
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: dist
           # v4+ drops dot-files by default; the site needs /.well-known/security.txt.
@@ -192,7 +192,7 @@ jobs:
           test -f rollback-site/index.html
           echo "run_id=$id" >> "$GITHUB_OUTPUT"
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: rollback-site
           name: github-pages-rollback
